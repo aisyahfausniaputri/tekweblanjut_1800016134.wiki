@@ -28,6 +28,11 @@ KELAS PRAKTIKUM : D
 ![image](https://user-images.githubusercontent.com/62318719/84520371-516f4d80-ac88-11ea-88d5-77f23c173ce5.png)
 
 
+![image](https://user-images.githubusercontent.com/62318719/84520579-a0b57e00-ac88-11ea-93cc-3a2843677f3c.png)
+
+
+
+5. Membuat coodingan output seperti gambar di bawah ini ( file isi cooding pada output latihan 2)
 
 
 
