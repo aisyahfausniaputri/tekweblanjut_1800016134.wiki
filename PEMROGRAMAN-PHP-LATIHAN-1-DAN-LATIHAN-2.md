@@ -16,6 +16,11 @@ KELAS PRAKTIKUM : D
 
 3. Kemudian, membuat Coodingan seperti di bawah ini ( file isi cooding pada Latihan 2)
 
+![image](https://user-images.githubusercontent.com/62318719/84519813-70211480-ac87-11ea-9a96-65e678258886.png)
+
+
+
+
 
 
 
