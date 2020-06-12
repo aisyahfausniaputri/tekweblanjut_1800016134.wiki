@@ -25,6 +25,11 @@ KELAS PRAKTIKUM : D
 4. Kemudian, membuat coodingan output seperti gambar di bawah ini ( file isi cooding pada output latihan 1)
 
 
+![image](https://user-images.githubusercontent.com/62318719/84520371-516f4d80-ac88-11ea-88d5-77f23c173ce5.png)
+
+
+
+
 
 
 
