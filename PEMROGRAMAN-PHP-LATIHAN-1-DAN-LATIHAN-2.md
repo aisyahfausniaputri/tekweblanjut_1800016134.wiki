@@ -71,5 +71,9 @@ KELAS PRAKTIKUM : D
 11. Kemudian, isi kolom tersebut sesuai yang di inginkan. seperti gambar di bawah ini
 
 
+![image](https://user-images.githubusercontent.com/62318719/84526145-a8c5eb80-ac91-11ea-8368-a2235cdd7334.png)
+
+
+
 
 
