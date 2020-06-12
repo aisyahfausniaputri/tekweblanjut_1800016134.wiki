@@ -35,6 +35,7 @@ KELAS PRAKTIKUM : D
 5. Membuat coodingan output seperti gambar di bawah ini ( file isi cooding pada output latihan 2)
 
 
+![image](https://user-images.githubusercontent.com/62318719/84520819-fa1dad00-ac88-11ea-9cd6-6eb35348034b.png)
 
 
 
