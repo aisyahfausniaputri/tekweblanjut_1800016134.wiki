@@ -65,6 +65,11 @@ KELAS PRAKTIKUM : D
 
 10. Lakukan kembali pada latihan 2 Buka File Dibrowser Dan Jalankan di broswer : localhost/lat1/latihan1.html dan akan menghasilkan tampilan seperti gambar di bawah ini
 
+![image](https://user-images.githubusercontent.com/62318719/84525931-4cfb6280-ac91-11ea-80af-86540c5981e3.png)
+
+
+11. Kemudian, isi kolom tersebut sesuai yang di inginkan. seperti gambar di bawah ini
+
 
 
 
