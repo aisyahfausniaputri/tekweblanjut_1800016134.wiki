@@ -48,3 +48,12 @@ KELAS PRAKTIKUM : D
 
 
 7.  Letakan File di folder XAMPP - htdocs - nama folder ( lat2) seperti gambar di bawah ini
+
+![image](https://user-images.githubusercontent.com/62318719/84524617-1b819780-ac8f-11ea-9787-c9813f5be7a8.png)
+
+
+8. Setelah itu Buka File Dibrowser Dan Jalankan di broswer : localhost/lat1/latihan1.html dan akan menghasilkan tampilan seperti gambar di bawah ini 
+
+
+
+
