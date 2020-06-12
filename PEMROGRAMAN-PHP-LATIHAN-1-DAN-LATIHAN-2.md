@@ -41,8 +41,10 @@ KELAS PRAKTIKUM : D
 ![image](https://user-images.githubusercontent.com/62318719/84521083-600a3480-ac89-11ea-9657-8eb4b00a7e4d.png)
 
 
-6. Letakan File di folder XAMPP - htdocs - nama folder ( lat1) seperti dibawah ini 
+6. Letakan File di folder XAMPP - htdocs - nama folder ( lat1) seperti gambar dibawah ini 
 
 
+![image](https://user-images.githubusercontent.com/62318719/84524267-89798f00-ac8e-11ea-9c7f-77f42adeee14.png)
 
 
+7.  Letakan File di folder XAMPP - htdocs - nama folder ( lat2) seperti gambar di bawah ini
