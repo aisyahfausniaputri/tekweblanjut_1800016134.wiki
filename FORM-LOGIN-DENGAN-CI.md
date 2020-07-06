@@ -19,5 +19,10 @@ PRAKTIKUM TEKWEB LANJUT : D
 
 3. Ini adalah coodingan saya pada user-form.php
 
+![image](https://user-images.githubusercontent.com/62318719/86620087-95483080-bf70-11ea-94a6-82b3c4995645.png)
+
+
+4. Ini adalah coodingan saya pada user-view.php
+
 
 
