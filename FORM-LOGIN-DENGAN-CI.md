@@ -34,3 +34,6 @@ PRAKTIKUM TEKWEB LANJUT : D
 
 6. Ini adalah coodingan saya pada Database.php
 
+![image](https://user-images.githubusercontent.com/62318719/86620729-afced980-bf71-11ea-856d-66ff68fb2cf0.png)
+
+
