@@ -7,5 +7,10 @@ TEKWEB LANJUT : C
 PRAKTIKUM TEKWEB LANJUT : D
 
 
-1. Ini adalah coodingan saya pada Login.php
+1. Pertama, saya akan menunjukkan coodingan saya. Ini adalah coodingan saya pada Login.php
+
+![image](https://user-images.githubusercontent.com/62318719/86619672-e3a8ff80-bf6f-11ea-933d-c52fdf819f3d.png)
+
+
+2. Ini adalah coodingan saya pada User.php
 
