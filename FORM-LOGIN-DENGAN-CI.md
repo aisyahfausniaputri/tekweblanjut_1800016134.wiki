@@ -29,3 +29,8 @@ PRAKTIKUM TEKWEB LANJUT : D
 
 5. Ini adalah coodingan saya pada Models M_User.php
 
+![image](https://user-images.githubusercontent.com/62318719/86620555-5bc3f500-bf71-11ea-8425-ddfc3a41713a.png)
+
+
+6. Ini adalah coodingan saya pada Database.php
+
