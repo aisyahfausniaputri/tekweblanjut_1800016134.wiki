@@ -7,6 +7,12 @@ TEKWEB LANJUT : C
 PRAKTIKUM TEKWEB LANJUT : D
 
 
+Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
+
+
+![image](https://user-images.githubusercontent.com/62318719/86623072-cc6d1080-bf75-11ea-86cb-c40b2ccd1dd3.png)
+
+
 1. Pertama, saya akan menunjukkan coodingan saya. Ini adalah coodingan saya pada Login.php
 
 ![image](https://user-images.githubusercontent.com/62318719/86619672-e3a8ff80-bf6f-11ea-933d-c52fdf819f3d.png)
