@@ -24,5 +24,8 @@ PRAKTIKUM TEKWEB LANJUT : D
 
 4. Ini adalah coodingan saya pada user-view.php
 
+![image](https://user-images.githubusercontent.com/62318719/86620267-e3f5ca80-bf70-11ea-82b1-eb2fc37de581.png)
 
+
+5. Ini adalah coodingan saya pada Models M_User.php
 
