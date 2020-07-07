@@ -61,4 +61,9 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 
 9. Ini adalah tampilan pada Database yang telah saya buat untuk login nanti 
 
+![image](https://user-images.githubusercontent.com/62318719/86807436-ba02dd80-c02e-11ea-88b5-b50f95fa6408.png)
+
+
+10. Kemudian, Saya login dengan Email yang sudah saya buat di database tadi tetapi saya salahin passwordnya 
+
 
