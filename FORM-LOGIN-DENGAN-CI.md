@@ -73,7 +73,7 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 11. Selanjutnya, saya login dengan email dan password yang telah saya buat di database dan berhasil menuju halaman berikutnya, tampilannya akan seperti gambar di bawah ini 
 
 
-![image](https://user-images.githubusercontent.com/62318719/86807917-2d0c5400-c02f-11ea-84e2-d10c3793dd39.png)
+![image](https://user-images.githubusercontent.com/62318719/86808454-bb80d580-c02f-11ea-8b8e-21126aea45cf.png)
 
 
 
