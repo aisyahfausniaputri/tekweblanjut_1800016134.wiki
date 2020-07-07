@@ -64,6 +64,16 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 ![image](https://user-images.githubusercontent.com/62318719/86807436-ba02dd80-c02e-11ea-88b5-b50f95fa6408.png)
 
 
-10. Kemudian, Saya login dengan Email yang sudah saya buat di database tadi tetapi saya salahin passwordnya 
+10. Kemudian, Saya login dengan Email yang sudah saya buat di database tadi tetapi saya salahin passwordnya dan tampilan yang akan muncul akan seperti gambar di bawah ini
+
+
+![image](https://user-images.githubusercontent.com/62318719/86807917-2d0c5400-c02f-11ea-84e2-d10c3793dd39.png)
+
+
+11. Selanjutnya, saya login dengan email dan password yang telah saya buat di database dan berhasil menuju halaman berikutnya, tampilannya akan seperti gambar di bawah ini 
+
+
+![image](https://user-images.githubusercontent.com/62318719/86807917-2d0c5400-c02f-11ea-84e2-d10c3793dd39.png)
+
 
 
