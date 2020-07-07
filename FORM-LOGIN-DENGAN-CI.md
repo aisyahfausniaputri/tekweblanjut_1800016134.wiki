@@ -49,7 +49,7 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 7. Selanjutnya, ini adalah Tampilan pada Form Login 
 
 
-![image](https://user-images.githubusercontent.com/62318719/86621986-00473680-bf74-11ea-9a29-fd112422ec89.png)
+![image](https://user-images.githubusercontent.com/62318719/86806059-59bf6c00-c02d-11ea-90fd-de1eb70cdbc5.png)
 
 
 8. Setelah itu, jika kita langsung mengklik Login tanpa mengisi kolom terlebih dahulu maka tampilan akan menjelaskan seperti di bawah ini
