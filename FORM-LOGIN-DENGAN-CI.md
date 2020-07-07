@@ -55,7 +55,10 @@ Sebelum memulai kita harus menyalakan XAMPP terlebih dahulu
 8. Setelah itu, jika kita langsung mengklik Login tanpa mengisi kolom terlebih dahulu maka tampilan akan menjelaskan seperti di bawah ini
 
 
-![image](https://user-images.githubusercontent.com/62318719/86622262-75b30700-bf74-11ea-83e6-55054d8a1802.png)
+![image](https://user-images.githubusercontent.com/62318719/86806410-aefb7d80-c02d-11ea-9bb0-c98a18317a5d.png)
 
 
-9. 
+
+9. Ini adalah tampilan pada Database yang telah saya buat untuk login nanti 
+
+
