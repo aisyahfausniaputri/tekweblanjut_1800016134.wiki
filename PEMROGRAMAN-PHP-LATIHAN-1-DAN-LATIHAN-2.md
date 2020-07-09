@@ -78,5 +78,7 @@ KELAS PRAKTIKUM : D
 
 
 
+NB : KAK maaf data yang di code pada praktikum minggu ini ketimpa sama data code praktikum yang baru 
+Terima kasih!
 
 
